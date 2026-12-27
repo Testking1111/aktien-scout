@@ -1,0 +1,112 @@
+[
+ {
+  "id": "sec:0001140361-26-049366",
+  "art": "Übernahme",
+  "tag": "2026-12-23",
+  "ticker": "BSBR",
+  "firma": "Banco Santander (Brasil) S.A.",
+  "text": "Übernahmeangebot von Banco Santander, S.A.",
+  "link": "https://www.sec.gov/Archives/edgar/data/891478/000114036126049366/ny20082033x6_sctot.htm",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "sec:0001750932-26-000008",
+  "art": "Übernahme",
+  "tag": "2026-12-21",
+  "ticker": "RWAY",
+  "firma": "Runway Growth Finance Corp.",
+  "text": "Übernahmeangebot von Runway Growth Capital LLC.",
+  "link": "https://www.sec.gov/Archives/edgar/data/1750932/000175093226000008/rway_schedulextoxbcpxv1-97.htm",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "sec:0001628280-26-076908",
+  "art": "Abspaltung",
+  "tag": "2026-12-03",
+  "ticker": "",
+  "firma": "Motion Holding Company, Inc.",
+  "text": "Will als eigene Aktie an die Börse, meist als Abspaltung von einem Konzern.",
+  "link": "https://www.sec.gov/Archives/edgar/data/2148536/000162828026076908/motionholdingcompanyinc-fo.htm",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "insider:GLNG:2026-12",
+  "art": "Insider",
+  "tag": "2026-12-23",
+  "ticker": "GLNG",
+  "firma": "GOLAR LNG LTD",
+  "text": "2 Insider, darunter der Chef oder Finanzchef, kauften für 5,2 Mio. $.",
+  "link": "https://www.sec.gov/Archives/edgar/data/1207179/000211734226000004/xslF345X06/wk-form4_1798060315.xml",
+  "gross": true,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "insider:MCHP:2026-12",
+  "art": "Insider",
+  "tag": "2026-12-21",
+  "ticker": "MCHP",
+  "firma": "MICROCHIP TECHNOLOGY INC",
+  "text": "Der Chef oder Finanzchef kaufte für 2,0 Mio. $.",
+  "link": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/xslF345X06/wk-form4_1797889983.xml",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "aktivist:MINE:2026-12-23",
+  "art": "Aktivist",
+  "tag": "2026-12-23",
+  "ticker": "MINE",
+  "firma": "Mayfair Gold Corp.",
+  "text": "Muddy Waters Capital LLC ist mit 18,9 % eingestiegen.",
+  "link": "https://www.sec.gov/Archives/edgar/data/1674192/000110465926140686/xslSCHEDULE_13D_X02/primary_doc.xml",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "aktivist:FLO:2026-12-22",
+  "art": "Aktivist",
+  "tag": "2026-12-22",
+  "ticker": "FLO",
+  "firma": "FLOWERS FOODS INC",
+  "text": "HESTIA CAPITAL PARTNERS LP ist mit 7,2 % eingestiegen.",
+  "link": "https://www.sec.gov/Archives/edgar/data/1815344/000119380526001666/xslSCHEDULE_13D_X02/primary_doc.xml",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "aktivist:CSV:2026-12-22",
+  "art": "Aktivist",
+  "tag": "2026-12-22",
+  "ticker": "CSV",
+  "firma": "CARRIAGE SERVICES INC",
+  "text": "Engine Capital, L.P. ist mit 7,3 % eingestiegen.",
+  "link": "https://www.sec.gov/Archives/edgar/data/1580320/000092189526003369/xslSCHEDULE_13D_X02/primary_doc.xml",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "fonds:META:2026-09-30",
+  "art": "Fonds",
+  "tag": "2026-09-30",
+  "ticker": "META",
+  "firma": "Meta Platforms Inc",
+  "text": "2 Fonds sind neu eingestiegen: Third Point (Loeb), Lone Pine.",
+  "link": "",
+  "gross": false,
+  "gefunden": "2026-12-27"
+ },
+ {
+  "id": "doppelt:TSM:Fonds+Insider",
+  "art": "Doppelt aufgefallen",
+  "tag": "2026-12-27",
+  "ticker": "TSM",
+  "firma": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "text": "Insider kauften für 170.550 $; unter den zehn größten Positionen bei Altimeter, Appaloosa, Coatue, Lone Pine.",
+  "link": "",
+  "gross": true,
+  "gefunden": "2026-12-27"
+ }
+]

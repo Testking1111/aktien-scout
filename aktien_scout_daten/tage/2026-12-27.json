@@ -1,0 +1,207 @@
+{
+ "tag": "2026-12-27",
+ "zeit": "13:49",
+ "kurse_bis": "2026-12-24",
+ "depots": {
+  "insider": {
+   "wert": null,
+   "aktien": [
+    "SPY",
+    "ESOA",
+    "GLNG",
+    "GLSI",
+    "MCHP",
+    "NXRT",
+    "RAVE",
+    "TSM",
+    "VRA"
+   ]
+  },
+  "fonds": {
+   "wert": null,
+   "aktien": [
+    "AMZN",
+    "GOOGL",
+    "MCO",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSM",
+    "UBER",
+    "V"
+   ]
+  },
+  "aktivisten": {
+   "wert": null,
+   "aktien": [
+    "SPY",
+    "CSV",
+    "FLO",
+    "MINE"
+   ]
+  },
+  "trend": {
+   "wert": null,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "dual": {
+   "wert": null,
+   "aktien": [
+    "EFA"
+   ]
+  },
+  "branchen": {
+   "wert": null,
+   "aktien": [
+    "XLB",
+    "XLE",
+    "XLK"
+   ]
+  },
+  "spy": {
+   "wert": null,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "welt": {
+   "wert": null,
+   "aktien": [
+    "URTH"
+   ]
+  }
+ },
+ "fonds": {},
+ "kaeufe": [
+  {
+   "id": "insider:ESOA:2026-12-26",
+   "quelle": "insider",
+   "ticker": "ESOA",
+   "firma": "Energy Services of America CORP"
+  },
+  {
+   "id": "insider:GLNG:2026-12-26",
+   "quelle": "insider",
+   "ticker": "GLNG",
+   "firma": "GOLAR LNG LTD"
+  },
+  {
+   "id": "insider:TSM:2026-12-26",
+   "quelle": "insider",
+   "ticker": "TSM",
+   "firma": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+  },
+  {
+   "id": "insider:VRA:2026-12-26",
+   "quelle": "insider",
+   "ticker": "VRA",
+   "firma": "Vera Bradley, Inc."
+  },
+  {
+   "id": "insider:MCHP:2026-12-26",
+   "quelle": "insider",
+   "ticker": "MCHP",
+   "firma": "MICROCHIP TECHNOLOGY INC"
+  },
+  {
+   "id": "insider:GLSI:2026-12-26",
+   "quelle": "insider",
+   "ticker": "GLSI",
+   "firma": "Greenwich LifeSciences, Inc."
+  },
+  {
+   "id": "insider:NXRT:2026-12-26",
+   "quelle": "insider",
+   "ticker": "NXRT",
+   "firma": "NexPoint Residential Trust, Inc."
+  },
+  {
+   "id": "insider:RAVE:2026-12-26",
+   "quelle": "insider",
+   "ticker": "RAVE",
+   "firma": "RAVE RESTAURANT GROUP, INC."
+  },
+  {
+   "id": "aktivisten:MINE:2026-12-26",
+   "quelle": "aktivisten",
+   "ticker": "MINE",
+   "firma": "Mayfair Gold Corp."
+  },
+  {
+   "id": "aktivisten:FLO:2026-12-26",
+   "quelle": "aktivisten",
+   "ticker": "FLO",
+   "firma": "FLOWERS FOODS INC"
+  },
+  {
+   "id": "aktivisten:CSV:2026-12-26",
+   "quelle": "aktivisten",
+   "ticker": "CSV",
+   "firma": "CARRIAGE SERVICES INC"
+  }
+ ],
+ "news": [
+  {
+   "art": "Übernahme",
+   "ticker": "BSBR",
+   "firma": "Banco Santander (Brasil) S.A.",
+   "text": "Übernahmeangebot von Banco Santander, S.A."
+  },
+  {
+   "art": "Übernahme",
+   "ticker": "RWAY",
+   "firma": "Runway Growth Finance Corp.",
+   "text": "Übernahmeangebot von Runway Growth Capital LLC."
+  },
+  {
+   "art": "Abspaltung",
+   "ticker": "",
+   "firma": "Motion Holding Company, Inc.",
+   "text": "Will als eigene Aktie an die Börse, meist als Abspaltung von einem Konzern."
+  },
+  {
+   "art": "Insider",
+   "ticker": "GLNG",
+   "firma": "GOLAR LNG LTD",
+   "text": "2 Insider, darunter der Chef oder Finanzchef, kauften für 5,2 Mio. $."
+  },
+  {
+   "art": "Insider",
+   "ticker": "MCHP",
+   "firma": "MICROCHIP TECHNOLOGY INC",
+   "text": "Der Chef oder Finanzchef kaufte für 2,0 Mio. $."
+  },
+  {
+   "art": "Aktivist",
+   "ticker": "MINE",
+   "firma": "Mayfair Gold Corp.",
+   "text": "Muddy Waters Capital LLC ist mit 18,9 % eingestiegen."
+  },
+  {
+   "art": "Aktivist",
+   "ticker": "FLO",
+   "firma": "FLOWERS FOODS INC",
+   "text": "HESTIA CAPITAL PARTNERS LP ist mit 7,2 % eingestiegen."
+  },
+  {
+   "art": "Aktivist",
+   "ticker": "CSV",
+   "firma": "CARRIAGE SERVICES INC",
+   "text": "Engine Capital, L.P. ist mit 7,3 % eingestiegen."
+  },
+  {
+   "art": "Fonds",
+   "ticker": "META",
+   "firma": "Meta Platforms Inc",
+   "text": "2 Fonds sind neu eingestiegen: Third Point (Loeb), Lone Pine."
+  },
+  {
+   "art": "Doppelt aufgefallen",
+   "ticker": "TSM",
+   "firma": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "text": "Insider kauften für 170.550 $; unter den zehn größten Positionen bei Altimeter, Appaloosa, Coatue, Lone Pine."
+  }
+ ]
+}

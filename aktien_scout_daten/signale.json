@@ -1,0 +1,79 @@
+[
+ {
+  "quelle": "insider",
+  "ticker": "ESOA",
+  "firma": "Energy Services of America CORP",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/xslF345X06/tm2632662-2_4seq1.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "GLNG",
+  "firma": "GOLAR LNG LTD",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1207179/000211734226000004/xslF345X06/wk-form4_1798060315.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "TSM",
+  "firma": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "VRA",
+  "firma": "Vera Bradley, Inc.",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1495320/000185394326000010/xslF345X06/form4-12222026_051201.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "MCHP",
+  "firma": "MICROCHIP TECHNOLOGY INC",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/xslF345X06/wk-form4_1797889983.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "GLSI",
+  "firma": "Greenwich LifeSciences, Inc.",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057972/xslF345X06/ownership.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "NXRT",
+  "firma": "NexPoint Residential Trust, Inc.",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1620393/000143774926040674/xslF345X06/rdgdoc.xml"
+ },
+ {
+  "quelle": "insider",
+  "ticker": "RAVE",
+  "firma": "RAVE RESTAURANT GROUP, INC.",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/718332/000114036126049487/xslF345X06/form4.xml"
+ },
+ {
+  "quelle": "aktivisten",
+  "ticker": "MINE",
+  "firma": "Mayfair Gold Corp.",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1674192/000110465926140686/xslSCHEDULE_13D_X02/primary_doc.xml"
+ },
+ {
+  "quelle": "aktivisten",
+  "ticker": "FLO",
+  "firma": "FLOWERS FOODS INC",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1815344/000119380526001666/xslSCHEDULE_13D_X02/primary_doc.xml"
+ },
+ {
+  "quelle": "aktivisten",
+  "ticker": "CSV",
+  "firma": "CARRIAGE SERVICES INC",
+  "tag": "2026-12-26",
+  "link": "https://www.sec.gov/Archives/edgar/data/1580320/000092189526003369/xslSCHEDULE_13D_X02/primary_doc.xml"
+ }
+]
