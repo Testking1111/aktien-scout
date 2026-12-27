@@ -1,0 +1,73 @@
+name: Aktien-Scout
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+    - cron: '47 11 * * *'
+  workflow_dispatch:
+    inputs:
+      fonds_nummer:
+        description: 'Nur fuer einen neuen Fonds: SEC-Nummer'
+        required: false
+      fonds_name:
+        description: 'Name des Fonds (leer lassen, um ihn zu entfernen)'
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.seite.outputs.page_url }}
+    env:
+      TZ: Europe/Berlin
+      PYTHONUNBUFFERED: '1'
+      SEC_KONTAKT: ${{ secrets.SEC_KONTAKT }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - uses: actions/cache@v6
+        with:
+          path: aktien_scout_daten/cache
+          key: scout-${{ github.run_id }}
+          restore-keys: scout-
+      - name: Fonds aufnehmen oder entfernen
+        if: ${{ inputs.fonds_nummer != '' }}
+        env:
+          NUMMER: ${{ inputs.fonds_nummer }}
+          NAME: ${{ inputs.fonds_name }}
+        run: |
+          if [ -n "$NAME" ]; then python aktien_scout.py fonds-dazu "$NUMMER" "$NAME"
+          else python aktien_scout.py fonds-weg "$NUMMER"; fi
+      - name: Daten sammeln
+        run: python aktien_scout.py --kein-browser
+      - name: Daten speichern
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A aktien_scout_daten
+          if ! git diff --cached --quiet; then
+            git commit -m "Daten vom $(date +%d.%m.%Y)"
+            git pull --rebase
+            git push
+          fi
+      - name: Seite bauen
+        run: mkdir seite && cp Aktien-Scout.html seite/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: seite
+      - id: seite
+        uses: actions/deploy-pages@v5
