@@ -1,6 +1,6 @@
 {
  "tag": "2026-12-27",
- "zeit": "13:49",
+ "zeit": "14:13",
  "kurse_bis": "2026-12-24",
  "depots": {
   "insider": {
@@ -202,6 +202,264 @@
    "ticker": "TSM",
    "firma": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
    "text": "Insider kauften für 170.550 $; unter den zehn größten Positionen bei Altimeter, Appaloosa, Coatue, Lone Pine."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Cashlin",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "FORP",
+   "firma": "Forest One Network Enterprise Sdn. Bhd.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "IntelliCloud Warehouse Holdings Ltd.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "RIGP",
+   "firma": "ReadySpaces Industrial Growth Partners, Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "BYOP",
+   "firma": "KiNRG, Inc.",
+   "text": "Steht kurz vor dem Börsengang, Preisspanne 5,00 $ bis 7,00 $, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "FFGG",
+   "firma": "FF Global Holdings Ltd",
+   "text": "Steht kurz vor dem Börsengang, Preisspanne 4,00 $ bis 6,00 $, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "DXST",
+   "firma": "Decent Holding Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "RZRA",
+   "firma": "Rezera Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS, Jefferies."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "CDPS",
+   "firma": "CloudDepots Holdings Inc.",
+   "text": "Steht kurz vor dem Börsengang, Preisspanne 5,00 $ bis 6,00 $, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Beauty Star Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "BLSR",
+   "firma": "BluGlass Ltd",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Neksai Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Londonla Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "MEEY",
+   "firma": "Meey Global Corp",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "EONR",
+   "firma": "EON Resources Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "NEOA",
+   "firma": "Neo Aeronautics, Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Gold Stone Technical Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "KVLT",
+   "firma": "CoVolt Power, Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von J.P. Morgan, UBS, Jefferies."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "DIAG",
+   "firma": "Diagonal Therapeutics, Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von J.P. Morgan, UBS, Jefferies."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "DDR",
+   "firma": "Artios Pharma Ltd",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS, Jefferies."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "CNDR",
+   "firma": "ConsumerDirect, Inc",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "RNABU",
+   "firma": "Rainier Acquisition Corp II",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "BRBM",
+   "firma": "BirchBioMed Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "EARS",
+   "firma": "Earlens Corp",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS, Wells Fargo."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "UCAI",
+   "firma": "UC Automotive Holdings Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "SLGB",
+   "firma": "Smart Logistics Global Ltd",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "MW",
+   "firma": "Tailored Brands, Inc. / DE",
+   "text": "Hat einen Börsengang beantragt, begleitet von Goldman Sachs, Morgan Stanley, BofA Securities."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "STA",
+   "firma": "Starton Holdings, Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "KOEI",
+   "firma": "Koei Group Co., Ltd.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Red Wisdom Creation Ltd",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "SOUD",
+   "firma": "Hacker Interstellar Inc.",
+   "text": "Steht kurz vor dem Börsengang, Preisspanne 10,50 $ bis 11,50 $, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "MWH",
+   "firma": "SOLV Energy, Inc.",
+   "text": "Neu an der Börse zu 27,00 $ je Aktie, Volumen 270,0 Mio. $."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "ARXS",
+   "firma": "Arxis, Inc.",
+   "text": "Neu an der Börse zu 52,00 $ je Aktie, Volumen 889,7 Mio. $."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "Judys Acquisition",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "",
+   "firma": "CPL Biopharma, Inc./NY",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "TIWD",
+   "firma": "Timwood Holdings Ltd",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "BENE",
+   "firma": "BEHNEH Ltd",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "BYAH",
+   "firma": "Park Ha Biological Technology Co., Ltd.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "EMI",
+   "firma": "Encore Medical, Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "KATX",
+   "firma": "KAT Construction Services, Inc.",
+   "text": "Steht kurz vor dem Börsengang, Preisspanne 5,00 $ bis 7,00 $, begleitet von UBS."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "ANT",
+   "firma": "Anthropic, PBC",
+   "text": "Neu an der Börse zu 83,00 $ je Aktie, Volumen 81,3 Mrd. $."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "SPCX",
+   "firma": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "text": "Neu an der Börse zu 135,00 $ je Aktie, Volumen 75,0 Mrd. $."
+  },
+  {
+   "art": "Doppelt aufgefallen",
+   "ticker": "SPCX",
+   "firma": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "text": "Neu an der Börse; unter den zehn größten Positionen bei Appaloosa, Coatue."
   }
  ]
 }
