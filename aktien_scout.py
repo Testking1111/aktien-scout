@@ -909,21 +909,24 @@ def lies_prospekt(text):
     t = re.sub(r"<(ix:header|style|script)\b.*?</\1>", " ", text, flags=re.S | re.I)
     t = " ".join(html.unescape(re.sub(r"<[^>]*>?", " ", t)).split())[:22000]
     t = re.sub(r"\$\s+(?=\d)", "$", t)
-    ist = bool(re.search(r"\b(is|are) (an|our|the) initial public offering|\bour initial public offering\b|no (established )?public (trading )?market", t, re.I)
-               and re.search("initial public offering", t, re.I))
+    # Spaetere Aktienverkaeufe erwaehnen den Boersengang auch, nennen aber den letzten Kurs statt "bisher kein Handel".
+    ist = bool(re.search(r"\bthis is (an|our|the) initial public offering", t, re.I)
+               or (re.search(r"\bno (established |current )?public (trading )?market", t, re.I) and re.search("initial public offering", t, re.I)
+                   and not re.search(r"last reported (sales?|closing) price|closing (sales? )?price of our", t, re.I)))
     preis = volumen = 0.0
     m = re.search(r"(?:offering price|price to (?:the )?public)[^$]{0,60}\$([\d,]+\.\d+)\s*\$([\d,]{9,})", t, re.I)
     if m:
         preis, volumen = zahl(m.group(1)), zahl(m.group(2))
     else:
         p = re.search(r"offering price[^$]{0,60}\$([\d,]+\.\d+)", t, re.I)
-        n = re.search(r"\b(\d{1,3}(?:,\d{3}){2,})\s+(?:[\w-]+\s+){0,5}(?:shares|ADSs)", t, re.I)
+        n = (re.search(r"\b(\d{1,3}(?:,\d{3}){2,})\s+(?:American Depositary Shares|ADSs)", t, re.I)     # der Preis gilt je ADS
+             or re.search(r"\b(\d{1,3}(?:,\d{3}){2,})\s+(?:[\w-]+\s+){0,5}shares", t, re.I))
         if p and n:
             preis, volumen = zahl(p.group(1)), zahl(p.group(1)) * zahl(n.group(1))
     spanne = re.search(r"between \$([\d,]+\.\d+) and \$([\d,]+\.\d+)", t)
     kuerzel = re.search(r"(?:symbol|ticker)s?\s*[“\"']\s*([A-Z]{1,5})\b", t)
     return dict(ist=ist, preis=preis, volumen=volumen, spanne=[zahl(spanne.group(1)), zahl(spanne.group(2))] if spanne else None,
-                ticker=kuerzel.group(1) if kuerzel else "", banken=[b for b in BANKEN if b.lower() in t.lower()][:3])
+                ticker=kuerzel.group(1) if kuerzel else "", banken=[b for b in BANKEN if re.search(r"(?<!\w)" + re.escape(b) + r"(?!\w)", t, 0 if b == "UBS" else re.I)][:3])
 
 
 def boersengaenge():
@@ -937,7 +940,7 @@ def boersengaenge():
         je.setdefault(m["_source"]["ciks"][0], m)
 
     def eine(m):
-        return m, mit_cache("ipo_" + m["_id"].split(":")[0], lambda: lies_prospekt(hole(adresse(m), anfang=200_000)))
+        return m, mit_cache("prospekt2_" + m["_id"].split(":")[0], lambda: lies_prospekt(hole(adresse(m), anfang=200_000)))
 
     aus = {}
     for m, p in parallel(eine, [m for m in fertig if firma(m)] + list(je.values()), "Prospekte"):
@@ -973,8 +976,10 @@ def news(stand):
         neu.append(dict(id=kennung, art=art, tag=tag, ticker=ticker, firma=firma, text=text, link=link, gross=gross))
 
     ipos = daten("news")["ipos"] if daten("news") else []
+    ipos_frisch = False
     try:
         ipos = boersengaenge()
+        ipos_frisch = True
     except Exception as e:
         fehler.append(f"Börsengänge nicht abrufbar ({e})")
     frisch = (heute - dt.timedelta(days=30)).isoformat()
@@ -1040,6 +1045,9 @@ def news(stand):
             text = "; ".join(x[1] for x in q.values())
             eintrag(f"doppelt:{t}:{'+'.join(sorted(q))}", "Doppelt aufgefallen", heute.isoformat(), t, next(iter(q.values()))[0], text[0].upper() + text[1:] + ".", gross=True)
     alt = lesen(NEWS, [])
+    if ipos_frisch:                                     # frische Eintraege, die eine erneute Pruefung nicht bestehen, wieder entfernen
+        gueltig, woche, neulich = {x["id"] for x in ipos}, plus(heute.isoformat(), -7), plus(heute.isoformat(), -25)
+        alt = [n for n in alt if not (n["art"] == "Börsengang" and n["gefunden"] >= woche and n["tag"] >= neulich and n["id"].split(":")[1] not in gueltig)]
     da = {n["id"] for n in alt}
     dazu = [dict(n, gefunden=heute.isoformat()) for n in neu if n["id"] not in da]
     schreiben(NEWS, alt + dazu)
