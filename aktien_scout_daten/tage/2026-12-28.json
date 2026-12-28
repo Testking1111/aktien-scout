@@ -1,0 +1,79 @@
+{
+ "tag": "2026-12-28",
+ "zeit": "15:31",
+ "kurse_bis": "2026-12-24",
+ "depots": {
+  "insider": {
+   "wert": null,
+   "aktien": [
+    "SPY",
+    "ESOA",
+    "GLNG",
+    "GLSI",
+    "MCHP",
+    "NXRT",
+    "RAVE",
+    "TSM",
+    "VRA"
+   ]
+  },
+  "fonds": {
+   "wert": null,
+   "aktien": [
+    "AMZN",
+    "GOOGL",
+    "MCO",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSM",
+    "UBER",
+    "V"
+   ]
+  },
+  "aktivisten": {
+   "wert": null,
+   "aktien": [
+    "SPY",
+    "CSV",
+    "FLO",
+    "MINE"
+   ]
+  },
+  "trend": {
+   "wert": null,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "dual": {
+   "wert": null,
+   "aktien": [
+    "EFA"
+   ]
+  },
+  "branchen": {
+   "wert": null,
+   "aktien": [
+    "XLB",
+    "XLE",
+    "XLK"
+   ]
+  },
+  "spy": {
+   "wert": null,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "welt": {
+   "wert": null,
+   "aktien": [
+    "URTH"
+   ]
+  }
+ },
+ "fonds": {},
+ "kaeufe": [],
+ "news": []
+}
