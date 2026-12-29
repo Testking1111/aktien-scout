@@ -1,6 +1,6 @@
 {
  "tag": "2026-12-29",
- "zeit": "14:41",
+ "zeit": "20:13",
  "kurse_bis": "2026-12-28",
  "depots": {
   "insider": {
@@ -11,9 +11,9 @@
     "GLNG",
     "GLSI",
     "MCHP",
+    "MDXG",
     "NXRT",
     "RAVE",
-    "SPY",
     "TSM",
     "VRA"
    ]
@@ -75,7 +75,14 @@
   }
  },
  "fonds": {},
- "kaeufe": [],
+ "kaeufe": [
+  {
+   "id": "insider:MDXG:2026-12-28",
+   "quelle": "insider",
+   "ticker": "MDXG",
+   "firma": "MIMEDX GROUP, INC."
+  }
+ ],
  "news": [
   {
    "art": "Übernahme",
