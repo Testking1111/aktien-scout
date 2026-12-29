@@ -1,0 +1,87 @@
+{
+ "tag": "2026-12-29",
+ "zeit": "14:41",
+ "kurse_bis": "2026-12-28",
+ "depots": {
+  "insider": {
+   "wert": 9975.0,
+   "aktien": [
+    "BBCI",
+    "ESOA",
+    "GLNG",
+    "GLSI",
+    "MCHP",
+    "NXRT",
+    "RAVE",
+    "SPY",
+    "TSM",
+    "VRA"
+   ]
+  },
+  "fonds": {
+   "wert": 9975.0,
+   "aktien": [
+    "AMZN",
+    "GOOGL",
+    "MCO",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSM",
+    "UBER",
+    "V"
+   ]
+  },
+  "aktivisten": {
+   "wert": 9975.0,
+   "aktien": [
+    "SPY",
+    "CSV",
+    "FLO",
+    "MINE"
+   ]
+  },
+  "trend": {
+   "wert": 9975.0,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "dual": {
+   "wert": 9975.0,
+   "aktien": [
+    "EFA"
+   ]
+  },
+  "branchen": {
+   "wert": 9975.0,
+   "aktien": [
+    "XLB",
+    "XLE",
+    "XLK"
+   ]
+  },
+  "spy": {
+   "wert": 9975.0,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "welt": {
+   "wert": 9975.0,
+   "aktien": [
+    "URTH"
+   ]
+  }
+ },
+ "fonds": {},
+ "kaeufe": [],
+ "news": [
+  {
+   "art": "Übernahme",
+   "ticker": "SPWH",
+   "firma": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+   "text": "Übernahmeangebot von Great Outdoors Group, LLC."
+  }
+ ]
+}

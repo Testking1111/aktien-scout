@@ -207,5 +207,16 @@
   "link": "",
   "gross": true,
   "gefunden": "2026-12-27"
+ },
+ {
+  "id": "sec:0001104659-26-141162",
+  "art": "Übernahme",
+  "tag": "2026-12-29",
+  "ticker": "SPWH",
+  "firma": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+  "text": "Übernahmeangebot von Great Outdoors Group, LLC.",
+  "link": "https://www.sec.gov/Archives/edgar/data/2167201/000110465926141162/tm2632524-1_sctoc.htm",
+  "gross": false,
+  "gefunden": "2026-12-29"
  }
 ]
