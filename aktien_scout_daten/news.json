@@ -218,5 +218,16 @@
   "link": "https://www.sec.gov/Archives/edgar/data/2167201/000110465926141162/tm2632524-1_sctoc.htm",
   "gross": false,
   "gefunden": "2026-12-29"
+ },
+ {
+  "id": "insider:MITT:2026-12",
+  "art": "Insider",
+  "tag": "2026-12-29",
+  "ticker": "MITT",
+  "firma": "TPG Mortgage Investment Trust, Inc.",
+  "text": "2 Insider, darunter der Chef oder Finanzchef, kauften für 1,2 Mio. $.",
+  "link": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026081421/xslF345X06/wk-form4_1798580103.xml",
+  "gross": false,
+  "gefunden": "2026-12-30"
  }
 ]

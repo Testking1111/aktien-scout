@@ -1,0 +1,112 @@
+{
+ "tag": "2026-12-30",
+ "zeit": "13:58",
+ "kurse_bis": "2026-12-29",
+ "depots": {
+  "insider": {
+   "wert": 9920.35,
+   "aktien": [
+    "BBCI",
+    "ESOA",
+    "GLNG",
+    "GLSI",
+    "MCHP",
+    "MDXG",
+    "MITT",
+    "NXRT",
+    "RAVE",
+    "TSM",
+    "VRA"
+   ]
+  },
+  "fonds": {
+   "wert": 9865.74,
+   "aktien": [
+    "AMZN",
+    "GOOGL",
+    "MCO",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSM",
+    "UBER",
+    "V"
+   ]
+  },
+  "aktivisten": {
+   "wert": 9961.28,
+   "aktien": [
+    "SPY",
+    "CSV",
+    "FLO",
+    "MINE"
+   ]
+  },
+  "trend": {
+   "wert": 9943.8,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "dual": {
+   "wert": 9944.14,
+   "aktien": [
+    "EFA"
+   ]
+  },
+  "branchen": {
+   "wert": 10004.9,
+   "aktien": [
+    "XLB",
+    "XLE",
+    "XLK"
+   ]
+  },
+  "spy": {
+   "wert": 9943.8,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "welt": {
+   "wert": 9939.48,
+   "aktien": [
+    "URTH"
+   ]
+  }
+ },
+ "fonds": {
+  "Abrams Capital": -0.00732,
+  "Akre Capital": -0.00116,
+  "Altimeter": -0.01546,
+  "Appaloosa (Tepper)": -0.01863,
+  "Baupost (Klarman)": 0.00067,
+  "Berkshire Hathaway (Buffett)": -0.00272,
+  "Coatue": -0.0149,
+  "Dorsey": -0.0078,
+  "Duquesne (Druckenmiller)": -0.00186,
+  "Greenlight/DME (Einhorn)": 0.00044,
+  "Himalaya (Li Lu)": -0.01092,
+  "Lone Pine": -0.00585,
+  "TCI (Hohn)": -0.00681,
+  "Third Point (Loeb)": -0.00732,
+  "ValueAct": -0.00545,
+  "Viking Global": -0.00311
+ },
+ "kaeufe": [
+  {
+   "id": "insider:MITT:2026-12-29",
+   "quelle": "insider",
+   "ticker": "MITT",
+   "firma": "TPG Mortgage Investment Trust, Inc."
+  }
+ ],
+ "news": [
+  {
+   "art": "Insider",
+   "ticker": "MITT",
+   "firma": "TPG Mortgage Investment Trust, Inc.",
+   "text": "2 Insider, darunter der Chef oder Finanzchef, kauften für 1,2 Mio. $."
+  }
+ ]
+}
