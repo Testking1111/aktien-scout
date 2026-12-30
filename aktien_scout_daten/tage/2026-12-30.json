@@ -1,12 +1,13 @@
 {
  "tag": "2026-12-30",
- "zeit": "13:58",
+ "zeit": "19:45",
  "kurse_bis": "2026-12-29",
  "depots": {
   "insider": {
    "wert": 9920.35,
    "aktien": [
     "BBCI",
+    "EFC",
     "ESOA",
     "GLNG",
     "GLSI",
@@ -99,6 +100,12 @@
    "quelle": "insider",
    "ticker": "MITT",
    "firma": "TPG Mortgage Investment Trust, Inc."
+  },
+  {
+   "id": "insider:EFC:2026-12-29",
+   "quelle": "insider",
+   "ticker": "EFC",
+   "firma": "Ellington Financial Inc."
   }
  ],
  "news": [
@@ -107,6 +114,12 @@
    "ticker": "MITT",
    "firma": "TPG Mortgage Investment Trust, Inc.",
    "text": "2 Insider, darunter der Chef oder Finanzchef, kauften für 1,2 Mio. $."
+  },
+  {
+   "art": "Börsengang",
+   "ticker": "OURA",
+   "firma": "Oura Inc.",
+   "text": "Hat einen Börsengang beantragt, begleitet von Goldman Sachs, Morgan Stanley, J.P. Morgan."
   }
  ]
 }

@@ -229,5 +229,16 @@
   "link": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026081421/xslF345X06/wk-form4_1798580103.xml",
   "gross": false,
   "gefunden": "2026-12-30"
+ },
+ {
+  "id": "ipo:0002133022:beantragt",
+  "art": "Börsengang",
+  "tag": "2026-12-30",
+  "ticker": "OURA",
+  "firma": "Oura Inc.",
+  "text": "Hat einen Börsengang beantragt, begleitet von Goldman Sachs, Morgan Stanley, J.P. Morgan.",
+  "link": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/oura-sx1a2.htm",
+  "gross": false,
+  "gefunden": "2026-12-30"
  }
 ]
