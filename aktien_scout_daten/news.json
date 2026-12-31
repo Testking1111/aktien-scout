@@ -240,5 +240,16 @@
   "link": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/oura-sx1a2.htm",
   "gross": false,
   "gefunden": "2026-12-30"
+ },
+ {
+  "id": "sec:0002147192-26-000021",
+  "art": "Abspaltung",
+  "tag": "2026-12-30",
+  "ticker": "",
+  "firma": "jermond davis life estate & trust",
+  "text": "Will als eigene Aktie an die Börse, meist als Abspaltung von einem Konzern.",
+  "link": "https://www.sec.gov/Archives/edgar/data/2147192/000214719226000021/plain_ascii_text_80_columns.txt",
+  "gross": false,
+  "gefunden": "2026-12-31"
  }
 ]
