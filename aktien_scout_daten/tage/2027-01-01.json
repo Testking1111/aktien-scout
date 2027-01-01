@@ -1,0 +1,100 @@
+{
+ "tag": "2027-01-01",
+ "zeit": "14:47",
+ "kurse_bis": "2026-12-31",
+ "depots": {
+  "insider": {
+   "wert": 9677.5,
+   "aktien": [
+    "BBCI",
+    "EFC",
+    "ESOA",
+    "GLNG",
+    "GLSI",
+    "MCHP",
+    "MDXG",
+    "MITT",
+    "NXRT",
+    "RAVE",
+    "TSM",
+    "VRA",
+    "VTS"
+   ]
+  },
+  "fonds": {
+   "wert": 9682.83,
+   "aktien": [
+    "AMZN",
+    "GOOGL",
+    "MCO",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSM",
+    "UBER",
+    "V"
+   ]
+  },
+  "aktivisten": {
+   "wert": 9853.32,
+   "aktien": [
+    "SPY",
+    "CSV",
+    "FLO",
+    "MINE"
+   ]
+  },
+  "trend": {
+   "wert": 9770.12,
+   "aktien": [
+    "SHY"
+   ]
+  },
+  "dual": {
+   "wert": 9863.51,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "branchen": {
+   "wert": 9848.71,
+   "aktien": [
+    "XLE",
+    "XLP",
+    "XLV"
+   ]
+  },
+  "spy": {
+   "wert": 9770.12,
+   "aktien": [
+    "SPY"
+   ]
+  },
+  "welt": {
+   "wert": 9795.88,
+   "aktien": [
+    "URTH"
+   ]
+  }
+ },
+ "fonds": {
+  "Abrams Capital": -0.03764,
+  "Akre Capital": -0.02613,
+  "Altimeter": -0.0378,
+  "Appaloosa (Tepper)": -0.04414,
+  "Baupost (Klarman)": -0.01405,
+  "Berkshire Hathaway (Buffett)": -0.01836,
+  "Coatue": -0.03924,
+  "Dorsey": -0.02009,
+  "Duquesne (Druckenmiller)": -0.00566,
+  "Greenlight/DME (Einhorn)": -0.02706,
+  "Himalaya (Li Lu)": -0.02539,
+  "Lone Pine": -0.02382,
+  "TCI (Hohn)": -0.03188,
+  "Third Point (Loeb)": -0.0313,
+  "ValueAct": -0.033,
+  "Viking Global": -0.02152
+ },
+ "kaeufe": [],
+ "news": []
+}
